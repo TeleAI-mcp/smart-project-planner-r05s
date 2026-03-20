@@ -1,2 +1,3 @@
-# smart-project-planner-r05s
-Automated issue comment bot repository
+# Smart Project Planner R05S
+
+Automated issue comment bot repository.
